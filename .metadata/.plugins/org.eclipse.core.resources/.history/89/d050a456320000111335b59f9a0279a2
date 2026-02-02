@@ -1,0 +1,10 @@
+package singletonscope;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class MYBean {
+	public MYBean () {
+		System.out.println("My bean constructor");
+	}
+}

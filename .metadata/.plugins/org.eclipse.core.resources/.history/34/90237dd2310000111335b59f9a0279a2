@@ -1,0 +1,13 @@
+package Prototype;
+
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+public class TestPrototypeApp {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		ApplicationContext ac = new AnnotationConfigApplicationContext(Config.class);
+	}
+
+}

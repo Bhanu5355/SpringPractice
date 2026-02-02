@@ -1,0 +1,14 @@
+package SpELAnnotationDemo;
+
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+@SpringBootApplication(scanBasePackages = {
+	    "SpELAnnotationDemo",
+	    "sessionpackage"
+	})
+	public class SpElAnnotationDemoApplication {
+	    public static void main(String[] args) {
+	        SpringApplication.run(SpElAnnotationDemoApplication.class, args);
+	    }
+	}

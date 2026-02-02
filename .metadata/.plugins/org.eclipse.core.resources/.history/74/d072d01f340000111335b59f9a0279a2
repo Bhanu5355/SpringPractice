@@ -1,0 +1,9 @@
+package sessionpackage;
+
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+import org.springframework.context.ApplicationContext;
+
+public class Sessiontest {
+	ApplicationContext ac = new AnnotationConfigApplicationContext(Sessionconfig.class);
+
+}

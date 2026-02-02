@@ -1,0 +1,14 @@
+package Prototype;
+
+import org.springframework.context.annotation.ComponentScan;
+import org.springframework.context.annotation.Scope;
+
+@ComponentScan
+@Scope("prototype")
+public class MyBean {
+	public MyBean() {
+		System.out.println("prototype bean called");
+	}
+	
+
+}

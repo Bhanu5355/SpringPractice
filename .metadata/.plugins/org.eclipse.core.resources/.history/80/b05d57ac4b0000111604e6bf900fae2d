@@ -1,0 +1,20 @@
+package SpELAnnotationDemo;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import SpELAnnotationDemo.EmployeeService;
+
+@RestController
+public class EmployeeController {
+	 private final EmployeeService employeeService;
+
+	    public EmployeeController(EmployeeService employeeService) {
+	        this.employeeService = employeeService;
+	    }
+
+	    @GetMapping("/spel")
+	    public String showSpELDemo() {
+	        return employeeService.getEmployeeDetails();
+	    }
+}
